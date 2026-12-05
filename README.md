@@ -1,17 +1,19 @@
-# Personal portfolio
+# DEOGRACIOUS | Web Development Portfolio
 
-A small, responsive portfolio website built with plain HTML and CSS. It needs no package installation or build tools, so it can run on a modest PC.
+A personal portfolio built with plain HTML and CSS to introduce DEOGRACIOUS, share current projects, and document a web development learning journey.
 
-## Open the site
+## Preview locally
 
-Open `index.html` in a web browser.
+Open `index.html` in a web browser. No packages, build tools, or internet connection are required for a local preview.
 
-## Make it yours
+## Project files
 
-1. Replace `Your Name` in `index.html` with your name.
-2. Edit the introduction and About section so they sound like you.
-3. Update the learning topics and project cards with your real skills and work.
-4. Replace `your.email@example.com` with an email address you want to share.
-5. Adjust colors, spacing, and layout in `styles.css`.
+- `index.html` contains the page content and section links.
+- `styles.css` contains the responsive layout, colors, and styling.
 
-The project cards are an editable starting point. Keep project descriptions accurate, especially while work is still in progress.
+## Current projects
+
+- **Android AVD launcher:** a Windows launcher for listing and starting Android virtual devices. The launcher and its tests are complete; testing the virtual phone still needs a PC with enough RAM.
+- **Portfolio website:** the second project, being built while learning HTML and CSS.
+
+The public portfolio includes a contact email and an optional equipment-support request. Keep these details on the site only while you are comfortable with them being publicly visible.
